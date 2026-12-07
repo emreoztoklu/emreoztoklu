@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="34" viewBox="0 0 520 34" role="img" aria-labelledby="title">
+  <title id="title">C/C++, STM32, FreeRTOS, Python, DSP and LVGL</title>
+  <g fill="#10273d" stroke="#3e8197">
+    <rect x="1" y="1" width="76" height="32" rx="8"/>
+    <rect x="86" y="1" width="84" height="32" rx="8"/>
+    <rect x="179" y="1" width="92" height="32" rx="8"/>
+    <rect x="280" y="1" width="79" height="32" rx="8"/>
+    <rect x="368" y="1" width="65" height="32" rx="8"/>
+    <rect x="442" y="1" width="77" height="32" rx="8"/>
+  </g>
+  <g fill="#defaff" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="15">
+    <text x="39" y="22">C/C++</text><text x="128" y="22">STM32</text>
+    <text x="225" y="22">FreeRTOS</text><text x="320" y="22">Python</text>
+    <text x="401" y="22">DSP</text><text x="481" y="22">LVGL</text>
+  </g>
+</svg>

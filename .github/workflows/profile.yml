@@ -1,0 +1,52 @@
+name: Profile assets
+
+on:
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "23 3,15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 scripts/profile_assets.py --check
+
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: publish-profile-assets
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Generate and validate the asset set
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/profile_assets.py
+          python3 scripts/profile_assets.py --check
+      - name: Publish changed SVGs to main
+        run: |
+          git add -- profile/*.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile analytics'
+          git push origin HEAD:main

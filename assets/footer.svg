@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="72" viewBox="0 0 960 72" role="img" aria-labelledby="title">
+  <title id="title">From Silicon to Intelligent Systems</title>
+  <rect width="960" height="72" rx="12" fill="#0b1a2c"/>
+  <path d="M28 36h153l15-14h66m436 28h66l15-14h153" fill="none" stroke="#64ddef" stroke-width="2"/>
+  <circle cx="262" cy="22" r="3" fill="#64ddef"/>
+  <circle cx="698" cy="50" r="3" fill="#64ddef"/>
+  <text x="480" y="43" text-anchor="middle" fill="#e5f1fa" font-family="system-ui, sans-serif" font-size="22">From Silicon to Intelligent Systems</text>
+</svg>

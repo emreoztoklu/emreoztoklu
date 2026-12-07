@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" role="img" aria-labelledby="title desc">
+  <title id="title">Top languages</title>
+  <desc id="desc">C: 98.5%, Assembly: 1.0%, HTML: 0.2%, Makefile: 0.2%, Python: 0.1%, Other languages: 0.1%</desc>
+  <rect x="1" y="1" width="958" height="250" rx="15" fill="#0b1a2c" stroke="#35536d"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="28" y="37" font-size="24" fill="#eaf6ff" text-anchor="start">Top languages</text>
+    <text x="28" y="63" font-size="14" fill="#c2d7e9" text-anchor="start">Share of bytes in public non-fork repositories, excluding this profile repository</text>
+    <text x="28" y="102" font-size="16" fill="#c2d7e9" text-anchor="start">C</text>
+    <rect x="225" y="92" width="590" height="9" rx="4" fill="#20364e"/>
+    <rect x="225" y="92" width="581.01" height="9" rx="4" fill="#6de2f5"/>
+    <text x="930" y="102" font-size="16" fill="#c2d7e9" text-anchor="end">98.5%</text>
+    <text x="28" y="126" font-size="16" fill="#c2d7e9" text-anchor="start">Assembly</text>
+    <rect x="225" y="116" width="590" height="9" rx="4" fill="#20364e"/>
+    <rect x="225" y="116" width="5.77" height="9" rx="4" fill="#70a8ff"/>
+    <text x="930" y="126" font-size="16" fill="#c2d7e9" text-anchor="end">1.0%</text>
+    <text x="28" y="150" font-size="16" fill="#c2d7e9" text-anchor="start">HTML</text>
+    <rect x="225" y="140" width="590" height="9" rx="4" fill="#20364e"/>
+    <rect x="225" y="140" width="1.11" height="9" rx="4" fill="#b9a5ff"/>
+    <text x="930" y="150" font-size="16" fill="#c2d7e9" text-anchor="end">0.2%</text>
+    <text x="28" y="174" font-size="16" fill="#c2d7e9" text-anchor="start">Makefile</text>
+    <rect x="225" y="164" width="590" height="9" rx="4" fill="#20364e"/>
+    <rect x="225" y="164" width="1.03" height="9" rx="4" fill="#69e4b4"/>
+    <text x="930" y="174" font-size="16" fill="#c2d7e9" text-anchor="end">0.2%</text>
+    <text x="28" y="198" font-size="16" fill="#c2d7e9" text-anchor="start">Python</text>
+    <rect x="225" y="188" width="590" height="9" rx="4" fill="#20364e"/>
+    <rect x="225" y="188" width="0.47" height="9" rx="4" fill="#ffcb7e"/>
+    <text x="930" y="198" font-size="16" fill="#c2d7e9" text-anchor="end">0.1%</text>
+    <text x="28" y="222" font-size="16" fill="#c2d7e9" text-anchor="start">Other languages</text>
+    <rect x="225" y="212" width="590" height="9" rx="4" fill="#20364e"/>
+    <rect x="225" y="212" width="0.61" height="9" rx="4" fill="#f69fb7"/>
+    <text x="930" y="222" font-size="16" fill="#c2d7e9" text-anchor="end">0.1%</text>
+  </g>
+</svg>

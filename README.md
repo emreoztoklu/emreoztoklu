@@ -1,241 +1,166 @@
-<div align="center">
+# Emre OZTOKLU
 
-<img width="100%" alt="Emre OZTOKLU" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003366,100:00B4D8&height=220&section=header&text=Emre%20OZTOKLU&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Embedded%20Systems%20%7C%20Avionics%20%7C%20R%26D&descAlignY=60&descSize=16"/>
+![Engineering Beyond Boundaries](assets/banner.svg)
 
-<img alt="Engineering focus" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1400&color=00B4D8&center=true&vCenter=true&width=700&lines=Embedded+Software+%26+Hardware;Avionics+%26+Airborne+Communications;Ku-Band+SATCOM+%26+RF+Modems;Digital+Signal+%26+Audio+Processing;Engineering+Beyond+Boundaries"/>
+**Embedded Systems Software & Hardware Developer** · Istanbul, Türkiye
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emreoztoklu/) [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge)](mailto:emreoztoklu@hotmail.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/emreoztoklu)
+*From Silicon to Intelligent Systems*
 
-![Location](https://img.shields.io/badge/Istanbul-T%C3%BCrkiye-003366) ![Profile Views](https://komarev.com/ghpvc/?username=emreoztoklu&color=0891b2)
+I work across aerospace and avionics, airborne communications, Ku-band SATCOM, RF and digital modems, and embedded audio. My engineering focus brings together firmware, electronics, digital signal processing, and hardware–software integration. I explore computer vision and edge AI through R&D and public experiments.
 
-**Engineering Beyond Boundaries — From Silicon to Intelligent Systems**
+[LinkedIn](https://www.linkedin.com/in/emreoztoklu/) · [Email](mailto:emreoztoklu@hotmail.com) · [GitHub](https://github.com/emreoztoklu)
 
-</div>
+![C/C++, STM32, FreeRTOS, Python, DSP and LVGL](assets/technologies.svg)
 
-## 👨‍💻 About Me
+## Selected Public Projects
 
-Embedded Systems Software & Hardware Developer working across avionics, airborne communications, Ku-band satellite communication, RF modem technologies and embedded audio systems. My engineering focus connects firmware, electronics, digital signal processing and hardware-software integration. I also explore computer vision, embedded graphical interfaces and intelligent systems.
+| Public non-fork repository | What it contains |
+| --- | --- |
+| [FLASH_W25N01GV](https://github.com/emreoztoklu/FLASH_W25N01GV) | C driver code for a W25N01GV SPI NAND flash device, including page access and block erase. |
+| [TEST-LVGL-STM32-ST7789](https://github.com/emreoztoklu/TEST-LVGL-STM32-ST7789) | LVGL experiments with an STM32/ST7789 target and an SDL2 desktop test setup. |
+| [DSP_STM32F4](https://github.com/emreoztoklu/DSP_STM32F4) | STM32F4 DSP exercises covering signal statistics, convolution, and CMSIS-DSP. |
+| [DSP_in_python](https://github.com/emreoztoklu/DSP_in_python) | Python signal-processing experiments with SciPy, including Butterworth filters and response plots. |
+| [ReadWavFile](https://github.com/emreoztoklu/ReadWavFile) | C examples for reading RIFF/WAVE headers and audio sample data. |
 
-Based in Istanbul, Türkiye. Open to embedded engineering and open-source collaboration.
+<details>
+<summary>Reference forks and their upstream projects</summary>
 
-## 🛰️ Engineering Focus
+| Reference fork | Upstream and topic |
+| --- | --- |
+| [STM32-Bootloader](https://github.com/emreoztoklu/STM32-Bootloader) | [Embetronicx](https://github.com/Embetronicx/STM32-Bootloader) · STM32 bootloader tutorials |
+| [OTA_update_STM32_using_ESP32](https://github.com/emreoztoklu/OTA_update_STM32_using_ESP32) | [ESP32-Musings](https://github.com/ESP32-Musings/OTA_update_STM32_using_ESP32) · STM32 firmware updates via ESP32 |
+| [SoapyPlutoSDR](https://github.com/emreoztoklu/SoapyPlutoSDR) | [pothosware](https://github.com/pothosware/SoapyPlutoSDR) · PlutoSDR module for SoapySDR |
+| [VL53L5CX-BNO08X-viewer](https://github.com/emreoztoklu/VL53L5CX-BNO08X-viewer) | [ferrolho](https://github.com/ferrolho/VL53L5CX-BNO08X-viewer) · Time-of-flight point-cloud viewer with IMU orientation |
+| [STM32_SPI_SDCARD](https://github.com/emreoztoklu/STM32_SPI_SDCARD) | [eziya](https://github.com/eziya/STM32_SPI_SDCARD) · FatFS over SPI on STM32 |
+
+</details>
+
+[Browse all public repositories](https://github.com/emreoztoklu?tab=repositories)
+
+## Engineering Focus
 
 | Domain | Focus |
-|---|---|
-| Aerospace & Avionics | UAV/UAS, airborne communication, mission systems, system integration |
-| SATCOM & RF | Ku-band satellite communications, RF modems, digital communication |
-| Avionics Data Buses | MIL-STD-1553, ARINC 429, ARINC 664 |
-| Design Assurance | DO-178C, DO-254, safety-critical systems, verification and validation |
-| Embedded Audio | I2S, audio codecs, digital audio processing |
-| Firmware & Hardware | C/C++, STM32, FreeRTOS, flash, bootloaders, embedded networking |
-| Research & Development | DSP, OpenCV, LVGL, intelligent embedded systems |
+| --- | --- |
+| Aerospace & avionics | UAV/UAS systems, airborne communications, safety-critical embedded systems, and system integration |
+| SATCOM & RF | Ku-band satellite communications, digital and RF modems, and baseband DSP |
+| Embedded software & hardware | Firmware, RTOS, device drivers, flash, hardware bring-up, and verification |
+| DSP & embedded audio | Digital filtering, real-time audio streaming, codec integration, and hardware–software interfaces |
 
-![SATCOM](https://img.shields.io/badge/Ku--Band_SATCOM-003366?style=for-the-badge) ![RF](https://img.shields.io/badge/RF_Modem-00599C?style=for-the-badge) ![1553](https://img.shields.io/badge/MIL--STD--1553-0078D4?style=for-the-badge) ![429](https://img.shields.io/badge/ARINC_429-0078D4?style=for-the-badge) ![664](https://img.shields.io/badge/ARINC_664-0078D4?style=for-the-badge) ![178](https://img.shields.io/badge/DO--178C-00695C?style=for-the-badge) ![254](https://img.shields.io/badge/DO--254-00695C?style=for-the-badge) ![I2S](https://img.shields.io/badge/I2S-6A1B9A?style=for-the-badge) ![Codec](https://img.shields.io/badge/Audio_Codec-6A1B9A?style=for-the-badge)
-
-## 🚀 Selected Public Projects
-
-| Repository | Engineering topic |
-|---|---|
-| [FLASH_W25N01GV](https://github.com/emreoztoklu/FLASH_W25N01GV) | W25N01GV flash driver |
-| [TEST-LVGL-STM32-ST7789](https://github.com/emreoztoklu/TEST-LVGL-STM32-ST7789) | STM32 display and LVGL GUI experiments |
-| [DSP_STM32F4](https://github.com/emreoztoklu/DSP_STM32F4) | Digital signal processing examples on STM32F4 |
-| [DSP_in_python](https://github.com/emreoztoklu/DSP_in_python) | DSP and digital filter experiments |
-| [ReadWavFile](https://github.com/emreoztoklu/ReadWavFile) | WAV file reading in C |
+The categories below distinguish engineering focus from study topics. Standards and tool names indicate areas of study or application. No formal certification is claimed.
 
 <details>
-<summary><b>Reference repositories & forks</b></summary>
+<summary>Avionics, design assurance & communication protocols</summary>
 
-| Repository | Upstream / topic |
-|---|---|
-| [STM32-Bootloader](https://github.com/emreoztoklu/STM32-Bootloader) | Embetronicx — custom bootloader |
-| [OTA_update_STM32_using_ESP32](https://github.com/emreoztoklu/OTA_update_STM32_using_ESP32) | ESP32-Musings — OTA updates |
-| [SoapyPlutoSDR](https://github.com/emreoztoklu/SoapyPlutoSDR) | pothosware — PlutoSDR plugin |
-| [VL53L5CX-BNO08X-viewer](https://github.com/emreoztoklu/VL53L5CX-BNO08X-viewer) | ferrolho — sensor visualization |
-| [STM32_SPI_SDCARD](https://github.com/emreoztoklu/STM32_SPI_SDCARD) | eziya — SPI SD card / FatFS |
-
-These are reference forks, not claims of original authorship.
-
-</details>
-
-[Explore all repositories](https://github.com/emreoztoklu?tab=repositories)
-
-## 💻 Languages & Development Tools
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet) ![MATLAB](https://img.shields.io/badge/MATLAB-ED6B21?style=for-the-badge) ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-00695C?style=for-the-badge) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv) ![LVGL](https://img.shields.io/badge/LVGL-0088CC?style=for-the-badge)
-
-## 🧰 Technical Portfolio
-
-These sections combine technical focus, knowledge areas and ongoing research. They do not imply formal certification or equal practical experience with every technology.
-
-<details>
-<summary><b>✈️ Aerospace, SATCOM & RF communication</b></summary>
-
-- Aerospace electronics, UAV/UAS, airborne communication and mission systems
-- Ku-band SATCOM, RF modem technologies, digital communications, RF interfaces
-- System integration, communication testing and validation
-- Research topics: SDR, BLOS, DVB-S2/S2X, baseband DSP, ASK/FSK/PSK, BPSK/QPSK/QAM, OFDM, FEC, channel coding, signal synchronization
+- **Standards and methods** — DO-178C, DO-254, safety-critical embedded software, Design Assurance Levels (DAL), requirements traceability, HLR/LLR, requirements-based testing, verification and validation, MC/DC, MISRA-C, static and dynamic analysis, and configuration management.
+- **Avionics data buses** — MIL-STD-1553, ARINC 429, ARINC 664, and AFDX.
+- **Embedded connectivity** — CAN/CAN FD, UART, SPI, I2C, I2S, USB, RS-232/422/485, Ethernet, TCP/IP, and UDP. Related topics include J1939, UDS, MQTT, Modbus, lwIP, and Wireshark.
+- **Further study** — DO-160, DO-330, DO-331, DO-332, DO-333, ARP4754B, ARP4761A, MIL-STD-461, MIL-STD-810, MBSE, IBM DOORS, Jama, Polarion, VectorCAST, LDRA, Polyspace, and Coverity. Systems engineering documentation includes ICD, SRS, SDD, and verification plans.
 
 </details>
 
 <details>
-<summary><b>🌐 Avionics data buses & networking</b></summary>
+<summary>Airborne SATCOM, RF & digital communication</summary>
 
-- MIL-STD-1553, ARINC 429, ARINC 664; AFDX (ARINC 664 Part 7) as a related topic
-- Ethernet, TCP/IP, UDP, USB, UART, SPI, I2C, I2S, SAI
-- CAN/CAN FD, RS-232/422/485
-- Further topics: J1939, UDS, Modbus, MQTT, lwIP, Wireshark, packet analysis
+- **Engineering topics** — Ku-band SATCOM, airborne satellite communication, RF and digital modems, digital communication, baseband processing, modulation and demodulation, and signal synchronization.
+- **Research** — SDR, BLOS, DVB-S2/S2X, ASK/FSK/PSK, BPSK/QPSK/QAM, OFDM, FEC, and channel coding.
 
 </details>
 
 <details>
-<summary><b>🛡️ Aerospace safety & design assurance</b></summary>
+<summary>Embedded audio, codecs & DSP</summary>
 
-- DO-178C — airborne software design assurance
-- DO-254 — airborne electronic hardware design assurance
-- Knowledge and study topics: DAL, HLR/LLR, bidirectional traceability, requirements-based testing, V&V, statement/decision/MC/DC coverage, MISRA C, configuration management, SQA
-- Further study: DO-160, DO-330, DO-331, DO-332, DO-333, ARP4754B, ARP4761A, MIL-STD-461, MIL-STD-810
-- Systems engineering, MBSE, ICD, SRS, SDD, verification plans and test procedures
-- Tools to explore: IBM DOORS, Jama, Polarion, VectorCAST, LDRA, Coverity, Polyspace
+- **Audio interfaces and integration** — I2S, SAI, TDM, PCM/PDM, ADC/DAC, audio codec device drivers, I2C/SPI register configuration, digital and low-latency audio processing, DMA-based streaming, circular and double buffering, and full-duplex audio.
+- **Timing and format** — MCLK/BCLK/LRCLK, PLL and audio clock configuration, sampling rates, bit depth, and gain control.
+- **DSP topics and tools** — FFT/DFT, FIR/IIR, CMSIS-DSP, digital filters, spectral and time/frequency-domain analysis, signal sampling and correlation, fixed-point and floating-point processing, MATLAB, NumPy, and SciPy.
 
 </details>
 
 <details>
-<summary><b>🎵 Embedded audio & codec engineering</b></summary>
+<summary>Firmware, RTOS, bootloaders & storage</summary>
 
-- I2S, embedded audio codecs, audio hardware and firmware integration
-- Related development topics: SAI, TDM, PCM/PDM, ADC/DAC, codec drivers and register configuration, DMA streaming, circular and double buffers
-- Audio clocks, MCLK/BCLK/LRCLK, PLL, sampling rates, bit depth, gain control, full-duplex audio, digital filtering and latency
-
-</details>
-
-<details>
-<summary><b>📈 Digital signal processing & computer vision</b></summary>
-
-- DSP with C/C++/Python, STM32 DSP experiments, MATLAB, OpenCV image and video processing
-- Study topics: CMSIS-DSP, NumPy, SciPy, FFT/DFT, FIR/IIR, spectral analysis, sampling, quantization, correlation, fixed/floating-point processing, optimization
-- Image filtering, feature extraction, object detection and tracking, motion analysis, embedded vision
+- **Firmware and processors** — C, C++, Python, C#, Assembly, ARM Cortex-M, STM32, HAL/LL, CMSIS, BSP, bare metal, DMA, NVIC, interrupts, GPIO, timers/PWM, ADC/DAC, watchdogs, device drivers, hardware bring-up, and FreeRTOS.
+- **RTOS topics** — tasks, scheduling, queues, mutexes, semaphores, event groups, task notifications, IPC, and memory management.
+- **Boot and storage topics** — bootloader architecture, flash read/write/erase, EEPROM, NAND/NOR flash, SPI flash, QSPI/OSPI, SDIO, SD card, eMMC, FatFS, linker scripts, memory mapping, firmware updates, IAP, OTA, CRC, secure boot, firmware integrity, recovery, and embedded cryptography.
+- **Additional platforms and research** — ARM Cortex-A, ESP32, NXP, PIC, AVR, Zephyr, Embedded Linux, device tree, Linux drivers, Yocto, Buildroot, FPGA/SoC, VHDL, Verilog, Xilinx, and Zynq.
 
 </details>
 
 <details>
-<summary><b>⚡ Firmware, processors, RTOS & embedded Linux</b></summary>
+<summary>Electronics, hardware integration & laboratory</summary>
 
-- STM32, ARM Cortex-M, embedded C/C++, FreeRTOS, Arduino
-- Development topics: bare metal, registers, HAL/LL, CMSIS, BSP, peripheral drivers, NVIC, interrupts, DMA, clocks/PLL, GPIO, ADC/DAC, timers, PWM, watchdogs
-- RTOS topics: tasks, scheduling, queues, mutexes, semaphores, event groups, task notifications, IPC, memory management
-- Further platforms and research: Cortex-A, ESP32, NXP, PIC, AVR, Zephyr, Embedded Linux, device tree, Linux drivers, Yocto, Buildroot, FPGA/SoC, VHDL, Verilog, Xilinx, Zynq
-
-</details>
-
-<details>
-<summary><b>🔐 Bootloader, storage & embedded security</b></summary>
-
-- Flash read/write/erase, bootloader design, W25N01GV, firmware updates
-- Development and research topics: EEPROM, internal/external flash, memory mapping, partitioning, linker scripts, IAP, OTA, firmware integrity, CRC/checksum, secure boot, AES, recovery
-- Further storage topics: SPI, QSPI, OSPI, SDIO, eMMC, FatFS
+- **Engineering topics** — analog and digital electronics, PCB design, Altium Designer, KiCad, signal and power integrity, EMI/EMC, hardware–software integration, and hardware verification.
+- **Bench and debug tools** — oscilloscope, Saleae Logic Analyzer, Digilent Analog Discovery 2, Kvaser, ST-LINK, Fluke multimeter, and JTAG/SWD.
+- **Laboratory research** — spectrum analyzer, vector network analyzer, RF signal generator, J-Link, TRACE32, SystemView, HIL/SIL, and BIT/PBIT/CBIT/IBIT.
 
 </details>
 
 <details>
-<summary><b>🖥️ Embedded GUI & intelligent systems</b></summary>
+<summary>Embedded GUI, computer vision & edge AI</summary>
 
-- LVGL, STM32/ST7789, embedded GUI and HMI
-- Display drivers, TFT/touch interfaces, framebuffer management and graphical optimization
-- Research interests: AI/ML, deep learning, neural networks, NLP, transformers, model training and evaluation, quantization, PyTorch, TensorFlow, ONNX, TinyML, TensorFlow Lite Micro, Edge AI
-
-</details>
-
-<details>
-<summary><b>🔋 Electronics, hardware & laboratory</b></summary>
-
-- Analog/digital electronics, mixed-signal hardware, PCB and schematic design topics, hardware bring-up and integration
-- Further study: Altium Designer, KiCad, power supplies, signal/power integrity, EMI/EMC, RF hardware interfaces
-
-| Laboratory equipment | Application |
-|---|---|
-| Oscilloscope | Signal measurement |
-| Digilent Analog Discovery 2 | Mixed-signal testing |
-| Saleae Logic Analyzer | Digital protocol analysis |
-| ST-LINK | MCU programming and debugging |
-| Kvaser | CAN bus analysis |
-| Fluke Multimeter | Electrical measurements |
-
-- Further laboratory tools: spectrum analyzer, VNA, signal generator, J-Link, TRACE32, SystemView
+- **Public experiments and engineering topics** — LVGL, embedded GUI, HMI, TFT LCD, display and framebuffer integration, OpenCV, image and video processing, and computer vision.
+- **Research** — AI, machine learning, deep learning, neural networks, Transformer architectures, NLP, PyTorch, TensorFlow, TensorFlow Lite Micro, ONNX, TinyML, Edge AI, model optimization, and quantization.
 
 </details>
 
 <details>
-<summary><b>🛠️ Software engineering & development environments</b></summary>
+<summary>Development environments & engineering practices</summary>
 
-- STM32CubeIDE, STM32CubeMX, IAR, Keil, MPLAB X, Visual Studio, VS Code, Arduino IDE, MATLAB
-- Linux, Windows, Android, MS SQL Server, HTML5
-- Additional tooling and practices: Assembly, Bash, Git, GitHub Actions, GCC, GDB, CMake, Makefile, PlatformIO, PyCharm, Jupyter, Docker, CI/CD
-- Modular architecture, OOP, embedded design patterns, code review, unit/integration testing, static/dynamic analysis, HIL/SIL, JTAG/SWD, technical documentation
-- Reliability research: BIT, PBIT, CBIT, IBIT
+- **IDEs and platforms** — STM32CubeIDE, STM32CubeMX, Keil MDK, IAR Embedded Workbench, MPLAB X, Visual Studio, Visual Studio Code, MATLAB, Arduino IDE, PlatformIO, Linux, Windows, Android, PyCharm, and Jupyter.
+- **Build and delivery** — Git, GitHub Actions, CMake, Makefile, GCC, GDB, Bash, Docker, and CI/CD.
+- **Engineering practices** — modular design, OOP, embedded design patterns, code review, unit and integration testing, and technical documentation. Other software topics include MS SQL Server and HTML5.
 
 </details>
 
-## 🏗️ Engineering Research Map
-
 <details>
-<summary><b>View conceptual engineering disciplines</b></summary>
+<summary>Conceptual embedded signal-processing chain</summary>
 
 ```mermaid
-flowchart TD
-    A[Engineering R&D] --> B[Avionics and SATCOM]
-    A --> C[Embedded Firmware]
-    A --> D[DSP and Audio]
-    A --> E[Hardware and Electronics]
-    A --> F[Verification and Design Assurance]
-    A --> G[Computer Vision and Edge AI]
+flowchart LR
+    A["Sensor or audio input"] --> B["Sampling and buffering"]
+    B --> C["Digital filtering"]
+    C --> D["Application output"]
+    B --> E["Verification"]
+    C --> E
+    D --> E
 ```
-
-This diagram describes general engineering disciplines, not a proprietary system architecture.
 
 </details>
 
-## 🎓 Education
+## GitHub Analytics
+
+![GitHub overview with public repository, star, and contribution counts](profile/stats.svg)
+
+![Top languages by GitHub-reported source bytes in public non-fork repositories](profile/top-langs.svg)
+
+![Daily contributions and trailing average over 90 days](profile/activity-90d.svg)
+
+<details>
+<summary>30-day and 365-day contribution activity</summary>
+
+![Daily contributions over 30 days](profile/activity-30d.svg)
+
+![Daily contributions over 365 days](profile/activity-365d.svg)
+
+</details>
+
+Activity counts come from the public GitHub contribution calendar and include the event types GitHub credits as contributions. The language distribution measures repository bytes.
+
+### Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emreoztoklu/emreoztoklu/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/emreoztoklu/emreoztoklu/output/github-snake.svg">
+  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/emreoztoklu/emreoztoklu/output/github-snake.svg">
+</picture>
+
+## Education
 
 | Institution | Field of study |
-|---|---|
+| --- | --- |
 | International University of Sarajevo | Electrical & Electronics Engineering |
 | Marmara University | Electronics & Communication Education |
 | Anatolian Technical High School | Electronics |
 
-## 📊 GitHub Analytics
+[Buy Me a Coffee](https://www.buymeacoffee.com/emreoztoklu) · [Ko-fi](https://ko-fi.com/emreoztoklu)
 
-<div align="center">
-
-<img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=emreoztoklu&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true"/>
-<img width="41%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emreoztoklu&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true"/>
-
-<img width="90%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=emreoztoklu&amp;theme=tokyonight&amp;hide_border=true"/>
-
-<img width="100%" alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=emreoztoklu&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true"/>
-
-</div>
-
-## 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emreoztoklu/emreoztoklu/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/emreoztoklu/emreoztoklu/output/github-snake.svg"/>
-  <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/emreoztoklu/emreoztoklu/output/github-snake.svg"/>
-</picture>
-
-## ☕ Support My Projects
-
-If you find my public projects and experiments useful, you can support future open-source developments.
-
-<div align="center">
-
-<a href="https://www.buymeacoffee.com/emreoztoklu"><img width="180" alt="Buy Me a Coffee" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"/></a>
-<a href="https://ko-fi.com/emreoztoklu"><img width="180" alt="Ko-fi" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3"/></a>
-
-**Research → Design → Develop → Integrate → Validate → Optimize**
-
-**Engineering Beyond Boundaries**
-
-<img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003366,100:00B4D8&height=100&section=footer"/>
-
-</div>
+![From Silicon to Intelligent Systems](assets/footer.svg)

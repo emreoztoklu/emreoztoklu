@@ -98,7 +98,7 @@ The categories below distinguish engineering focus from study topics. Standards 
 
 - **Engineering topics** — analog and digital electronics, PCB design, Altium Designer, KiCad, signal and power integrity, EMI/EMC, hardware–software integration, and hardware verification.
 - **RF measurements** — spectrum analyzer, RF power meter, and bit error rate (BER) measurement.
-- **Hardware platforms and RF components** — PZ 451, Xilinx Zynq-7045, and AD9361 RF transceiver.
+- **Hardware platforms and RF components** — TeamCast, PZ 451, Xilinx Zynq-7045, and AD9361 RF transceiver.
 - **Bench and debug tools** — oscilloscope, Saleae Logic Analyzer, Digilent Analog Discovery 2, Kvaser, ST-LINK, Fluke multimeter, JTAG/SWD, and PuTTY for serial console access.
 - **Laboratory research** — vector network analyzer, RF signal generator, J-Link, TRACE32, SystemView, HIL/SIL, and BIT/PBIT/CBIT/IBIT.
 

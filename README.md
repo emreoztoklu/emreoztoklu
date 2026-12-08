@@ -69,6 +69,7 @@ The categories below distinguish engineering focus from study topics. Standards 
 <summary>Airborne SATCOM, RF & digital communication</summary>
 
 - **Engineering topics** — Ku-band SATCOM, airborne satellite communication, RF and digital modems, digital communication, baseband processing, modulation and demodulation, and signal synchronization.
+- **SDR and RF analysis tools** — GNU Radio and SigDigger.
 - **Research** — SDR, BLOS, DVB-S2/S2X, ASK/FSK/PSK, BPSK/QPSK/QAM, OFDM, FEC, and channel coding.
 
 </details>
@@ -96,8 +97,10 @@ The categories below distinguish engineering focus from study topics. Standards 
 <summary>Electronics, hardware integration & laboratory</summary>
 
 - **Engineering topics** — analog and digital electronics, PCB design, Altium Designer, KiCad, signal and power integrity, EMI/EMC, hardware–software integration, and hardware verification.
-- **Bench and debug tools** — oscilloscope, Saleae Logic Analyzer, Digilent Analog Discovery 2, Kvaser, ST-LINK, Fluke multimeter, and JTAG/SWD.
-- **Laboratory research** — spectrum analyzer, vector network analyzer, RF signal generator, J-Link, TRACE32, SystemView, HIL/SIL, and BIT/PBIT/CBIT/IBIT.
+- **RF measurements** — spectrum analyzer, RF power meter, and bit error rate (BER) measurement.
+- **Hardware platforms and RF components** — PZ 451, Xilinx Zynq-7045, and AD9361 RF transceiver.
+- **Bench and debug tools** — oscilloscope, Saleae Logic Analyzer, Digilent Analog Discovery 2, Kvaser, ST-LINK, Fluke multimeter, JTAG/SWD, and PuTTY for serial console access.
+- **Laboratory research** — vector network analyzer, RF signal generator, J-Link, TRACE32, SystemView, HIL/SIL, and BIT/PBIT/CBIT/IBIT.
 
 </details>
 

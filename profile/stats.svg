@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="188" viewBox="0 0 960 188" role="img" aria-labelledby="title desc">
   <title id="title">GitHub overview</title>
-  <desc id="desc">Public repositories: 65, Non-fork repositories: 19, Stars on non-forks: 7, Contributions · 365 days: 20</desc>
+  <desc id="desc">Public repositories: 65, Non-fork repositories: 19, Stars on non-forks: 7, Contributions · 365 days: 24</desc>
   <rect x="1" y="1" width="958" height="186" rx="15" fill="#0b1a2c" stroke="#35536d"/>
   <g font-family="system-ui, sans-serif">
     <text x="28" y="37" font-size="24" fill="#eaf6ff" text-anchor="start">GitHub overview</text>
@@ -10,7 +10,7 @@
     <text x="260" y="135" font-size="16" fill="#c2d7e9" text-anchor="start">Non-fork repositories</text>
     <text x="492" y="106" font-size="36" fill="#6de2f5" text-anchor="start">7</text>
     <text x="492" y="135" font-size="16" fill="#c2d7e9" text-anchor="start">Stars on non-forks</text>
-    <text x="724" y="106" font-size="36" fill="#6de2f5" text-anchor="start">20</text>
+    <text x="724" y="106" font-size="36" fill="#6de2f5" text-anchor="start">24</text>
     <text x="724" y="135" font-size="16" fill="#c2d7e9" text-anchor="start">Contributions · 365 days</text>
     <text x="28" y="163" font-size="14" fill="#c2d7e9" text-anchor="start">Source: GitHub public repositories and profile contribution calendar</text>
   </g>
